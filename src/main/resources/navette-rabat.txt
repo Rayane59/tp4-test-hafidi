@@ -1,0 +1,5 @@
+Fiche fictive pour tester le routage du TP 4. Ces renseignements ne constituent pas un horaire réel.
+La navette de démonstration de Rabat relie la gare de Rabat-Ville au campus fictif Ibn Battouta.
+Le premier départ de la gare est à 7 h 20 et le dernier est à 18 h 40.
+Les arrêts du scénario sont Gare, Bibliothèque et Campus. Le trajet dure environ 25 minutes.
+Le tarif de démonstration est de 5 dirhams.
